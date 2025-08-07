@@ -1,0 +1,89 @@
+// Barkha Kumari 
+// 24070123029
+// Entc A1
+
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    int a;
+    float b;
+    char c;
+    double d;
+    
+    cout << "Enter a Number: \n";
+    cin >> a;
+    
+    cout << "Enter a Decimal Number: \n";
+    cin >> b;
+    
+    cout << "Enter a Character: \n";
+    cin >> c;
+    
+    cout << "Enter a Bigger Decimal Number: \n";
+    cin >> d;
+    
+    int* pointer_a = &a;
+    float* pointer_b = &b;
+    char* pointer_c = &c;
+    double* pointer_d = &d;
+
+    // Incremented pointers stored in new variables
+    int* next_pointer_a = pointer_a + 1;
+    float* next_pointer_b = pointer_b + 1;
+    char* next_pointer_c = pointer_c + 1;
+    double* next_pointer_d = pointer_d + 1;
+    cout << endl;
+    
+    cout << "You Entered: \n";
+
+    cout << "A Number: " << a << endl;
+    cout << "Original pointer (int): " << pointer_a << endl;
+    cout << "Pointer after increment (int): " << next_pointer_a << endl;
+    cout << endl;
+
+    cout << "A Decimal Number: " << b << endl;
+    cout << "Original pointer (float): " << pointer_b << endl;
+    cout << "Pointer after increment (float): " << next_pointer_b << endl;
+    cout << endl;
+
+    cout << "A Character: " << c << endl;
+    cout << "Original pointer (char): " << static_cast<void*>(pointer_c) << endl;
+    cout << "Pointer after increment (char): " << static_cast<void*>(next_pointer_c) << endl;
+    cout << endl;
+
+    cout << "A Bigger Decimal Number: " << d << endl;
+    cout << "Original pointer (double): " << pointer_d << endl;
+    cout << "Pointer after increment (double): " << next_pointer_d << endl;
+
+    return 0;
+}
+
+/* OUTPUT
+Enter a Number: 
+5
+Enter a Decimal Number: 
+42.6
+Enter a Character: 
+K
+Enter a Bigger Decimal Number: 
+12.36589
+You Entered: 
+ A Number: 5
+The pointer for Number is: 0x61fefc
+Increment of Pointer of Number is: 0x61ff00
+
+A decimal Number: 42.6
+The pointer for Decimal Number is: 0x61fef8
+Increment of Pointer of decimal Number is: 0x61fefc
+
+A Character: K
+The pointer for Character is: Kff*B
+Increment of Pointer of Character is: ff*B
+
+A bigger Decimal Numebr: 12.3659
+The pointer for Bigger Decimal Number is: 0x61fee8
+Increment of Pointer of Bigger decimal Number is: 0x61fefc
+*/
+
